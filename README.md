@@ -1,3 +1,3 @@
-# pips-solver/backend
+# Pips Solver
 
-This repository is a Git submodule containing the backend for the pips-solver service.
+This repository stores all of the submodules needed to run the pips-solver service end-to-end.

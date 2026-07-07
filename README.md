@@ -1,5 +1,3 @@
-# Go submodule template
+# pips-solver/backend
 
-This repository is a source-free Go workspace template containing two independent modules:
-
-- `backend`: reusable backend library packages
+This repository is a Git submodule containing the backend for the pips-solver service.
